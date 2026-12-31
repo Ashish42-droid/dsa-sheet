@@ -106,6 +106,7 @@ This repository will contain my all dsa learning from basic to advanced
 | [0875-koko-eating-bananas](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0973-k-closest-points-to-origin) |
+| [0994-rotting-oranges](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ashish42-droid/dsa-sheet/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-last-stone-weight](https://github.com/Ashish42-droid/dsa-sheet/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Ashish42-droid/dsa-sheet/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -191,6 +192,7 @@ This repository will contain my all dsa learning from basic to advanced
 | [0200-number-of-islands](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0994-rotting-oranges](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0994-rotting-oranges) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Ashish42-droid/dsa-sheet/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Ashish42-droid/dsa-sheet/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Divide and Conquer
@@ -373,6 +375,7 @@ This repository will contain my all dsa learning from basic to advanced
 | [0226-invert-binary-tree](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0994-rotting-oranges](https://github.com/Ashish42-droid/dsa-sheet/tree/master/0994-rotting-oranges) |
 ## Binary Search Tree
 |  |
 | ------- |
